@@ -1,0 +1,12 @@
+# Maxfiy kalitlar va virtual muhit
+.env
+.venv/
+venv/
+
+# Python kesh fayllari
+__pycache__/
+*.py[cod]
+
+# Test ma'lumotlar va muharrir sozlamalari
+leads.csv
+.vscode/
